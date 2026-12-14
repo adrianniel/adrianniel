@@ -28,8 +28,8 @@ FIELDS = [
     ("Role", "Full-Stack Developer"),
     ("Location", "Bohol, Philippines"),
     ("Lab", "MAKASA Laboratory"),
-    ("Status", "Building Pinnly: personal walls for anonymous notes"),
-    ("Stack", "TypeScript · React · Next.js · React Native · Node.js · NestJS · Prisma · MySQL"),
+    ("Status", "Now building Pinnly and iQueue"),
+    ("Stack", "TypeScript · React · Next.js · React Native · Tauri · NestJS · Prisma · MySQL"),
 ]
 
 W = 1120
