@@ -17,6 +17,14 @@ ASSETS = ROOT / "assets"
 
 PROJECTS = [
     {
+        "name": "Pinnly",
+        "slug": "pinnly",
+        "tag": "coming soon",
+        "url": "https://github.com/adrianniel/Pinnly",
+        "desc": "Your personal wall for everyone's words: everyone gets their own wall where friends can pin anonymous notes.",
+        "stack": ["Next.js", "Express", "Prisma", "MySQL"],
+    },
+    {
         "name": "Tumbli",
         "slug": "tumbli",
         "tag": "live",
@@ -47,6 +55,14 @@ PROJECTS = [
         "url": "https://dagohoypharmacy.boncales.com/",
         "desc": "Point-of-sale and pharmacy operations workspace with role-based screens for owners, admins and cashiers.",
         "stack": ["React", "TypeScript", "NestJS", "MySQL"],
+    },
+    {
+        "name": "Portfolio",
+        "slug": "portfolio",
+        "tag": "live",
+        "url": "https://nieladrian.vercel.app/",
+        "desc": "My personal site: one view at a time, project pages, live visitor presence and Pako, a hummingbird guide.",
+        "stack": ["React", "Vite", "Tailwind", "Supabase"],
     },
 ]
 
